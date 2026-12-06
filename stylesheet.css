@@ -1314,4 +1314,3 @@ audio {
     		-webkit-transform: scale(0.9);
     	}
     }*/
-#bg-slideshow { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; } #bg-slide-img { width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity 0.8s ease; }
