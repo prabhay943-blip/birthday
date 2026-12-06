@@ -237,23 +237,5 @@
 
 </script>
 <script>
-  (function () {
-    const bgPhotos = [
-      "images.jpg",
-      "944412329_1703263134839194_3180180009426105825_n.jpg",
-      "944959836_1703263141505860_6573437558059209986_n.jpg"
-    ];
-    const imgEl = document.getElementById("bg-slide-img");
-    if (!imgEl || bgPhotos.length < 2) return;
-    let idx = 0;
-    setInterval(() => {
-      imgEl.style.opacity = "0";
-      setTimeout(() => {
-        idx = (idx + 1) % bgPhotos.length;
-        imgEl.src = bgPhotos[idx];
-        imgEl.style.opacity = "1";
-      }, 800);
-    }, 4000);
-  })();
-</script>	
+  
 </html>
