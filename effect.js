@@ -198,8 +198,8 @@ function loopNine() {
 			$("p:nth-child("+i+")").fadeOut('slow').delay(800).promise().done(function(){
 			i=i+1;
 			$("p:nth-child("+i+")").fadeIn('slow').delay(1000);
-			if(i==72){
-				$("p:nth-child(72)").fadeOut('slow').promise().done(function () {
+			if(i==73){
+				$("p:nth-child(73)").fadeOut('slow').promise().done(function () {
 					$('.cake').fadeIn('fast');
 				});
 				
