@@ -1334,8 +1334,9 @@ audio {
 }
 html, body {
   width: 100%;
-  height: 100vh;
-  overflow: hidden;
+  height: 100vh !important;
+  max-height: 100vh !important;
+  overflow: hidden !important;
 }
 .cake-cover {
   margin-top: 0 !important;
