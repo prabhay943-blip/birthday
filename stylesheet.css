@@ -1336,13 +1336,15 @@ html, body {
   overflow-x: hidden;
   
 }
-.cake-cover,
-.cake,
-.cake-section {
-  margin-top: -40px !important;
+.cake-cover {
+  margin-top: 0 !important;
   padding-top: 0 !important;
+  position: relative;
+  z-index: 2;
 }
 
-.message {
-  margin-top: 10px !important;
+.cake {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  transform: translateY(-50px);
 }
