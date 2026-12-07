@@ -1339,3 +1339,12 @@ html, body {
 .cake-cover {
   margin-top: 0px !important;
 }
+.message {
+  margin-top: 20px !important;
+}
+
+.cake-cover,
+.cake {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
