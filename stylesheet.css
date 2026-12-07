@@ -1346,5 +1346,5 @@ html, body {
 .cake {
   margin-top: 0 !important;
   padding-top: 0 !important;
-  transform: translateY(-50px);
+  transform: translateY(-100px);
 }
