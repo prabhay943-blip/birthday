@@ -1330,5 +1330,9 @@ audio {
   height: 100%;
   object-fit: contain;
   object-position: center;
-  opacity: 0.15;
+  opacity: 0.50;
+}
+html, body {
+  overflow-x: hidden;
+  max-height: 100vh;
 }
