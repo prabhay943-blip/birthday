@@ -1333,8 +1333,9 @@ audio {
   opacity: 0.50;
 }
 html, body {
-  overflow-x: hidden;
-  
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
 }
 .cake-cover {
   margin-top: 0 !important;
